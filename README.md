@@ -1,53 +1,46 @@
-<h1 align="center">
-  Hey there, I'm Victor Lima! 
-  <img src="https://cultofthepartyparrot.com/parrots/hd/laptop_parrot.gif" height="30"/>
-</h1>
-
-<h3 align="center">
-  Security Engineer from Brazil 🇧🇷, based in Germany 🇩🇪  
-  <img src="https://emojis.slackmojis.com/emojis/images/1628955689/48630/meow_germany.png?1628955689" height="30"/>
-</h3>
-
----
-
-### 👨‍💻 About Me  
-I'm a Security Engineer with a strong background in **Blue Team operations**, specializing in **Detection Engineering, Incident Response, Cloud Security, Corporate Security**, and **Application Security**.  
-
-While my expertise lies in defensive security, I'm also passionate about **Offensive Security, vulnerability research, and bug hunting**.  
-
-Currently, I'm focused on **automating SOC workflows and enhancing Threat Detection** using **Python** and **Bash**. I'm also diving into **Machine Learning (ML)** and **User and Entity Behavior Analytics (UEBA)** to improve security detection capabilities.
-
----
-
-### ⚡ Tech Stack & Skills  
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,js,ts,react,nodejs,solidity,graphql,vscode,docker,kubernetes,aws,linux,gitlab&theme=dark" />
-  </a>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" width="100%" alt="Hi, I'm Victor. I build the systems a security team uses to notice an attack and respond to it. Three 8-bit scenes: agentic triage, detection as code and threat hunting.">
+</picture>
 </p>
 
----
-
-### 📊 GitHub Stats  
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=V1ctorLima&theme=dracula&show_icons=true&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=V1ctorLima&hide=html&layout=compact&theme=dracula&hide_border=true" height="160" />
+  <a href="https://vlima.in">Blog</a> ·
+  <a href="https://vlima.in/projects/">Projects</a> ·
+  <a href="https://www.linkedin.com/in/victorlimasec/">LinkedIn</a> ·
+  <a href="https://hackerone.com/r31dxtreme">HackerOne</a> ·
+  <a href="mailto:me@vlima.in">me@vlima.in</a> ·
+  <a href="https://github.com/V1ctorLima/V1ctorLima/blob/main/README.pt.md">Em português</a>
 </p>
 
----
+I'm a security engineer from Brazil 🇧🇷, based in Germany 🇩🇪. I came up through network security, incident response, cloud security and detection engineering, and I still hunt bugs and play CTFs because it keeps the attacker's view close.
 
-### 📬 Connect with Me  
-<p align="center">
-  <a href="https://www.linkedin.com/in/victorlimasec">
-    <img alt="Linkedin Victor Lima" src="https://img.shields.io/badge/Victor_Lima-blue?&logo=Linkedin&logoColor=white&style=for-the-badge&link=https://www.linkedin.com/in/victorlimasec/" />
-  </a>
-  <a href="mailto:me@vlima.in">
-    <img alt="Gmail me@vlima.in" src="https://img.shields.io/badge/me@vlima.in-006bed?&logo=Gmail&logoColor=white&style=for-the-badge&link=mailto:me@vlima.in" />
-  </a>
-  <a href="https://github.com/V1ctorLima">
-    <img alt="Github @V1ctorLima" src="https://img.shields.io/github/followers/V1ctorLima?label=follow&style=for-the-badge" />
-  </a>
-  <a href="https://vlima.in">
-    <img alt="Website vlima.in" src="https://img.shields.io/badge/vlima.in-000000?&logo=Firefox&logoColor=white&style=for-the-badge&link=https://vlima.in" />
-  </a>
+### What I'm focused on now
+
+- **Agentic triage.** Agents that investigate every alert, people who own every decision, and the roles that appear between them.
+- **Detection as code.** Detections as software: in git, tested in CI, shipped by merge and measured in production.
+- **Threat hunting and research.** From a hypothesis to a hunt to a rule that fires next time.
+
+Mostly in Python, on AWS, GCP and Azure.
+
+### What I'm building
+
+<a href="https://vlima.in/log-pipeline/"><img src="./assets/maps.webp" width="100%" alt="A folded paper map with four panels, ingestion, detection, triage and response, with a yellow pin on each and a magnifying glass over one"></a>
+
+### Good places to start reading
+
+- [Why I'm writing about the agentic SOC](https://vlima.in/blog/why-the-agentic-soc/)
+- [Anatomy of an agentic triage pipeline](https://vlima.in/blog/anatomy-of-an-agentic-triage-pipeline/)
+- [Detection as code from scratch, part 1: the pipeline](https://vlima.in/blog/detection-as-code-from-scratch/)
+
+<p>
+<a href="https://hackerone.com/r31dxtreme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hackerone-dark.svg">
+    <img src="./assets/hackerone-light.svg" width="100%" alt="Bug bounty on HackerOne as of December 2026: reputation 597, signal 4.37, impact 31.25, 98th percentile for impact">
+  </picture>
+</a>
 </p>
+
+If you are building something similar, I'd like to [hear from you](mailto:me@vlima.in).
