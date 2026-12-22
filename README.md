@@ -28,12 +28,6 @@ Mostly in Python, on AWS, GCP and Azure.
 
 <a href="https://vlima.in/log-pipeline/"><img src="./assets/maps.webp" width="100%" alt="A folded paper map with four panels, ingestion, detection, triage and response, with a yellow pin on each and a magnifying glass over one"></a>
 
-**[Security operations maps](https://vlima.in/log-pipeline/)** are interactive cheat sheets you zoom between, from log ingestion on AWS to detection, triage and incident response.
-
-- **[Duplicate alerts with MinHash](https://vlima.in/projects/alert-dedup-minhash/)** groups near-identical alerts with no LLM and no GPU, on a queue you can generate yourself.
-- **[Figures as code](https://vlima.in/projects/figures-as-code/)** is a small Python kit that draws every chart and diagram on my blog as SVG.
-- **[vlima.in](https://github.com/V1ctorLima/vlima.in)** is the blog itself, in the open.
-
 ### Good places to start reading
 
 - [Why I'm writing about the agentic SOC](https://vlima.in/blog/why-the-agentic-soc/)
